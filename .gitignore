@@ -1,0 +1,24 @@
+# Secrets / config
+.env
+.env.local
+
+# Personal data (PII)
+base_resume.pdf
+base_resume.docx
+job_tracker.db
+resumes/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Claude local settings (machine-specific paths)
+.claude/settings.local.json
+
+# OS
+.DS_Store
+**/.DS_Store
